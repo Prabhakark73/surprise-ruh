@@ -249,7 +249,7 @@ window.CFG = {
       tiers: [
         { name: "Bronze Star", min: 60, reward: "A handwritten poem, read to you by me on a video call." },
         { name: "Silver Star", min: 75, reward: "The poem, plus a surprise parcel that I will arrange to reach your door." },
-        { name: "Gold Star", min: 85, reward: "Everything above, plus one whole evening where you choose the movie, the food and the plan." }
+        { name: "Gold Star", min: 85, reward: "Everything above, plus whole night talk, no sleep." }
       ],
       loseIfBelow: false,
       consolation: "Every single day you showed up. That is the real prize, and it comes with a long video call from me."
@@ -261,7 +261,7 @@ window.CFG = {
       tiers: [
         { name: "Rising Voice", min: 8, reward: "A video call where we speak only English for ten minutes, and I read you a love letter." },
         { name: "Clear Voice", min: 14, reward: "The call, plus a gift I will choose to match how far you have come." },
-        { name: "Golden Voice", min: 18, reward: "Everything above, plus a day planned entirely by you, whenever we are together." }
+        { name: "Golden Voice", min: 18, reward: "Everything above, plus a one thing of your choice." }
       ],
       loseIfBelow: false,
       consolation: "You started, and you kept going. That is already a victory. We will keep practising together."
