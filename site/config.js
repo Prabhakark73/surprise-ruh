@@ -62,7 +62,7 @@ window.CFG = {
     { q: "How many months have I been the luckiest husband?", a: "8|eight", h: "" },
     { q: "What is the best beverage to me which I always wants to have?", a: "duddhu|dudu|hb|honey bunny", h: "" },
     { q: "How many things should you think of tonight that you are proud of?", a: "3|three", h: "Read the letter again." },
-    { q: "bur me kya ghuswana h bubbu", a: "land|lund", h: "" },
+    { q: "which was our best month till now", a: "July", h: "" },
     { q: "Which year begins today?", a: "love", h: "" },
     { q: "How many resolutions did you write yesterday?", a: "3|three", h: "" },
     { q: "What number will tomorrow's envelope be?", a: "31|thirty one|thirty-one", h: "The last one." },
